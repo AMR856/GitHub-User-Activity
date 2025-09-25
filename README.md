@@ -1,4 +1,3 @@
-markdown
 # GitHub Activity Fetcher
 
 A simple **Node.js CLI tool** that fetches and displays a GitHub user’s recent public activity using the [GitHub Events API](https://docs.github.com/en/rest/activity/events).
